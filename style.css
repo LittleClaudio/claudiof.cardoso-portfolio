@@ -263,16 +263,33 @@ section {
 
 #wpp-icon {
   color: #25d366;
+  transition: 0.3s;
+}
+
+#wpp-icon:hover {
+  filter: brightness(1.2) drop-shadow(0 0 8px rgba(37, 211, 102, 0.5));
 }
 
 #github-icon {
-  color: #25d366;
+  color: #e8f7ec;
+  transition: 0.3s;
 }
 
-#email-icon {
-  color: #25d366;
+#github-icon:hover {
+  filter: drop-shadow(0 0 8px rgba(232, 247, 236, 0.6));
 }
 
+#instagram-icon {
+  background: linear-gradient(135deg, #fdad5c 0%, #e74c41 25%, #d946aa 50%, #4d5fd9 75%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  transition: 0.3s;
+}
+
+#instagram-icon:hover {
+  filter: brightness(1.2);
+}
 .redes-sociais a {
   color: var(--text-color);
   font-size: 1.2rem;
