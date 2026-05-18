@@ -1,0 +1,375 @@
+/* CONFIGURAÇÕES GERAIS */
+:root {
+  --bg-color: #020703;
+  --second-bg-color: #07150d;
+  --text-color: #e8f7ec;
+  --main-color: #39d98b;
+  --muted-text: #9db9a8;
+  --panel-bg: rgba(3, 13, 7, 0.75);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  border: none;
+  outline: none;
+  scroll-behavior: smooth;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  overflow-x: hidden; /* Evita barra de rolagem horizontal indesejada */
+  background-image:
+    radial-gradient(
+      circle at top left,
+      rgba(57, 217, 139, 0.14),
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(47, 155, 87, 0.1),
+      transparent 18%
+    );
+}
+
+section {
+  min-height: 100vh;
+  padding: 10rem 9% 2rem;
+}
+
+.heading {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.heading span {
+  color: var(--main-color);
+}
+
+.btn {
+  display: inline-block;
+  padding: 1rem 2.8rem;
+  background: linear-gradient(
+    135deg,
+    rgba(57, 217, 139, 0.95),
+    rgba(18, 100, 58, 0.95)
+  );
+  border-radius: 4rem;
+  color: var(--bg-color);
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 20px rgba(57, 217, 139, 0.55);
+}
+
+/* CABEÇALHO E MENU */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 2rem 9%;
+  background: rgba(1, 7, 3, 0.92);
+  backdrop-filter: blur(16px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+  border-bottom: 1px solid rgba(57, 217, 139, 0.1);
+}
+
+.logo {
+  font-size: 1.5rem;
+  color: var(--text-color);
+  font-weight: 700;
+}
+
+.logo span {
+  color: var(--main-color);
+}
+
+.navbar a {
+  font-size: 1.1rem;
+  color: var(--text-color);
+  margin-left: 2rem;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: var(--main-color);
+}
+
+/* ESTILO DO ÍCONE HAMBURGUER (Escondido por padrão no PC) */
+.menu-icon {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 21px;
+  cursor: pointer;
+}
+
+.menu-icon .bar {
+  height: 3px;
+  width: 100%;
+  background-color: var(--text-color);
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+/* HOME SECTION */
+.home {
+  display: flex;
+  align-items: center;
+}
+
+.home-content h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.home-content h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0.5rem 0;
+}
+
+.home-content p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin-bottom: 2rem;
+  color: #94a3b8;
+}
+
+/* SOBRE MIM */
+.sobre {
+  background: linear-gradient(
+    180deg,
+    rgba(3, 20, 9, 0.98),
+    rgba(8, 28, 15, 0.95)
+  );
+  text-align: center;
+}
+
+.sobre-conteudo {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: var(--muted-text);
+  background: var(--panel-bg);
+  border: 1px solid rgba(57, 217, 139, 0.16);
+  border-radius: 1.25rem;
+  padding: 2rem;
+  backdrop-filter: blur(12px);
+}
+
+.sobre-conteudo h3 {
+  margin-top: 2rem;
+  color: var(--text-color);
+}
+
+.skills {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.skill-tag {
+  background: rgba(57, 217, 139, 0.12);
+  color: var(--main-color);
+  padding: 0.5rem 1.5rem;
+  border-radius: 2rem;
+  font-weight: 600;
+  border: 1px solid rgba(57, 217, 139, 0.35);
+}
+
+/* PROJETOS */
+.projetos-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.projeto-card {
+  background: rgba(3, 20, 9, 0.95);
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 1px solid rgba(57, 217, 139, 0.14);
+  transition: 0.3s;
+  backdrop-filter: blur(10px);
+}
+
+.projeto-card:hover {
+  transform: scale(1.02);
+  border-color: rgba(57, 217, 139, 0.5);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+}
+
+.placeholder-img {
+  height: 200px;
+  background: rgba(11, 32, 17, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted-text);
+}
+
+.projeto-info {
+  padding: 1.5rem;
+}
+
+.projeto-info h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+}
+
+.projeto-info p {
+  font-size: 1rem;
+  color: var(--muted-text);
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+.btn-projeto {
+  color: var(--main-color);
+  font-weight: 600;
+}
+
+/* CONTATO */
+.contato {
+  background: var(--bg-color);
+  text-align: center;
+  padding: 5rem 9%;
+}
+
+.redes-sociais {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+#wpp-icon {
+  color: #25d366;
+}
+
+#github-icon {
+  color: #25d366;
+}
+
+#email-icon {
+  color: #25d366;
+}
+
+.redes-sociais a {
+  color: var(--text-color);
+  font-size: 1.2rem;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.redes-sociais a:hover {
+  color: var(--main-color);
+}
+
+.copyright {
+  font-size: 0.9rem;
+  color: #8ea790;
+}
+
+/* ===================================================
+   MEDIA QUERIES (A MÁGICA DA RESPONSIVIDADE)
+   =================================================== */
+
+/* Ajustes para Notebooks menores e Tablets grandes */
+@media (max-width: 991px) {
+  .header {
+    padding: 2rem 5%;
+  }
+  section {
+    padding: 10rem 5% 2rem;
+  }
+  .home-content h1 {
+    font-size: 3.5rem;
+  }
+}
+
+/* Ajustes para Tablets e Celulares (Abaixo de 768px de largura) */
+@media (max-width: 768px) {
+  .menu-icon {
+    display: flex; /* Mostra o ícone hamburguer */
+  }
+
+  /* Transforma o menu em uma barra lateral escondida */
+  .navbar {
+    position: absolute;
+    top: 100%;
+    left: -100%;
+    width: 100%;
+    padding: 1rem 5%;
+    background: rgba(15, 23, 42, 0.98);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    transition: 0.4s ease;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Quando o JS injetar a classe 'active', o menu aparece */
+  .navbar.active {
+    left: 0;
+  }
+
+  .navbar a {
+    display: block;
+    font-size: 1.3rem;
+    margin: 1.5rem 0;
+    text-align: center;
+  }
+
+  /* Animação do ícone de menu virando um "X" ao abrir */
+  .menu-icon.active .bar:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+  }
+  .menu-icon.active .bar:nth-child(2) {
+    opacity: 0;
+  }
+  .menu-icon.active .bar:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+  }
+
+  /* Ajustes de textos na Home */
+  .home-content h1 {
+    font-size: 2.8rem;
+  }
+  .home-content h3 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Ajustes finos para telas pequenas de Celular (Abaixo de 480px) */
+@media (max-width: 480px) {
+  .home-content h1 {
+    font-size: 2.2rem;
+  }
+  .heading {
+    font-size: 2rem;
+  }
+  .sobre-conteudo {
+    font-size: 1rem;
+  }
+  .projetos-container {
+    grid-template-columns: 1fr; /* Força uma coluna única nos projetos */
+  }
+}
